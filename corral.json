@@ -1,0 +1,7 @@
+{
+  "info": {
+    "name": "local_key_binder",
+    "description": "SSH key generator for agents and dev accounts with organized vault paths and monotonic numbering."
+  },
+  "deps": []
+}
